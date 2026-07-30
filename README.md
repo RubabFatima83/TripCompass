@@ -8,7 +8,7 @@ A responsive travel recommendation website built using HTML, CSS, and JavaScript
 
 TravelBloom helps users explore travel destinations through a simple and intuitive interface. Users can search for destination categories such as countries, beaches, and temples to receive travel recommendations. The project focuses on responsive design, structured layouts, and interactive frontend functionality.
 
-🔗 **Live Demo:** [View TravelBloom](https://rubab-dev9.github.io/TravelBloom/)
+🔗 **Live Demo:**  [View TravelBloom](https://rubab-dev9.github.io/TravelBloom/)
 
 ---
 
